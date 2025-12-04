@@ -1,0 +1,11 @@
+```python
+import random
+
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+favorite_colors = ["red", "blue", "green", "yellow", "purple"]
+
+for i in range(10):
+    name = random.choice(names)
+    color = random.choice(favorite_colors)
+    print(f"{name}'s favorite color is {color}")
+```
